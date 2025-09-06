@@ -1,4 +1,4 @@
-<h1 align="center"> Weather Portal </h1> <br>
+<h1 align="center"> Weather Tracker </h1> <br>
 <p align="center">
 https://forecastviewer-v4ly.onrender.com/
 </p>
@@ -29,4 +29,4 @@ If you would like to run this application locally, please download the repositor
 
 - Flask Framework: Application utilizes the Python Flask framework to build a responsive web application with API endpoints and dynamic template rendering.
 
-- WeatherAPI: Data is received using RESTful API calls to WeatherAPI.com, providing real-time weather conditions, 7-day forecasts, and hourly weather data with JSON response parsing.
+- Open Meteo API: Data is received using RESTful API calls to Open Meteo, providing real-time weather conditions, 7-day forecasts, and hourly weather data with JSON response parsing.
