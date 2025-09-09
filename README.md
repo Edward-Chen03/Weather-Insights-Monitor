@@ -1,4 +1,4 @@
-<h1 align="center"> Weather Tracker </h1> <br>
+<h1 align="center"> Weather Insights Monitor </h1> <br>
 <p align="center">
 https://forecastviewer-v4ly.onrender.com/
 </p>
