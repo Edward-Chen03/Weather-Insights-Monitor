@@ -5,7 +5,7 @@ https://forecastviewer-v4ly.onrender.com/
 
 ## Introduction
 
-A small-scale Flask application designed to provide personalized weather forecasts with location management. Users can view 7-day forecasts, save favorite locations, and access detailed hourly weather data in real time. 
+A small-scale Flask application designed to provide personalized weather forecasts with location management. Users can view 7-day forecasts, save favorite locations, and access detailed hourly weather data in real time. (NOTE: This project is no longer maintained and may or may not work correctly)
 
 ## Features/Specifications
 
